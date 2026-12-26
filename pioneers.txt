@@ -1,0 +1,6 @@
+1. Geoffrey Hinton - Contributions to neural networks and deep learning.
+2. Yann LeCun - Development of convolutional neural networks.
+3. Andrew Ng - Popularization of deep learning education and applications.
+4. Frank Rosenblatt - Introduction of the perceptron.
+5. Ian Goodfellow - Introduction of Generative Adversarial Networks.
+6. Alex Krizhevsky - Co-developer of AlexNet.

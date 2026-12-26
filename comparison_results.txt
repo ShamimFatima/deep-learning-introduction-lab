@@ -1,0 +1,4 @@
+LogisticRegression   train_size= 100 accuracy=0.885 time=0.10s
+MLP(64,64)           train_size= 100 accuracy=0.878 time=0.44s
+LogisticRegression   train_size=1257 accuracy=0.961 time=3.10s
+MLP(64,64)           train_size=1257 accuracy=0.974 time=3.46s
